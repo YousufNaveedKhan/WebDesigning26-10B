@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card</title>
+    <style>
+        /* Universal Selector */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f7f7f7;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .navbar {
+            background-color: #222;
+            color: white;
+
+            padding: 10px 20px;
+
+            position: sticky;
+
+            top: 0;
+
+            /* z-index: 100; */
+        }
+
+        .navbar h2 {
+            display: inline-block;
+        }
+
+        .nav-links {
+            display: inline-block;
+            margin-left: 250px;
+
+            /* position: relative;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%); */
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            margin-left: 20px;
+        }
+
+        main {
+            text-align: center;
+            padding: 20px 40px;
+
+        }
+
+        main h2 {
+            margin-bottom: 10px;
+        }
+
+        main .subtitle {
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .product-card {
+            width: 400px;
+            height: 350px;
+
+            position: relative;
+
+            background-color: white;
+
+            margin: auto;
+
+            overflow: hidden;
+
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 100%;
+
+            object-fit: fill;
+        }
+
+        .product-info {
+            position: absolute;
+            bottom: 0;
+
+            padding: 20px;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            transform: translateY(100%);
+            transition: 0.5s;
+        }
+
+        .product-card:hover .product-info {
+            transform: translateY(0);
+        }
+
+        .product-info h3,
+        p {
+            margin-bottom: 10px;
+        }
+
+        .product-info button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        .sale-badge {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            border-radius: 12px;
+            background-color: rgba(224, 12, 12, 0.6);
+            color: black;
+            padding: 10px;
+            font-weight: 500;
+
+        }
+
+        .help-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            transition: 0.3s ease;
+        }
+
+        .help-button:hover {
+            bottom: 25px;
+            right: 25px;
+
+        }
+
+        .help-button button {
+
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .help-button button:hover {
+            padding: 15px 30px;
+            background-color: #0876eb;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <h2>Techstore</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <h2>Our premium headphones</h2>
+        <p class="subtitle">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+
+        <div class="product-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYwK4CwL1_zkdMMLj5Fh87Vl5DLGIA-0AZQb0TKlEbTg&s"
+                alt="Product Image" class="product-image">
+
+            <div class="product-info">
+                <h3>Premium Headphone</h3>
+                <p>
+                    Lorem ipsum dolor
+                    sit amet consectetur
+                    adipisicing elit.
+                </p>
+
+                <p>Rs. 8,999</p>
+
+                <button>View Product</button>
+            </div>
+
+            <div class="sale-badge">
+                <span>30% OFF</span>
+            </div>
+        </div>
+
+        <div class="help-button">
+            <button>Help Me</button>
+        </div>
+    </main>
+</body>
+
+</html>
