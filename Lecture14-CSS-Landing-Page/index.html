@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lec14 - CSS Landing Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            color: #1f2937;
+        }
+
+        .page {
+            min-height: 100vh;
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+        }
+        
+        .navbar {
+            padding: 18px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+        }
+
+        .logo {
+            color: #4f46e5;
+            font-size: 22px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #374151;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #6b7280;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 22px;
+            border-radius: 8px;
+            background: #4f46e5;
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #3730a3;
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            flex: 1;
+            min-height: 280px;
+            display: grid;
+            place-items: center;
+            border-radius: 20px;
+            background: #eef2ff;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .features {
+            max-width: 1100px;
+            margin: 0 auto 60px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            padding: 25px;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            background: white;
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            color: #6b7280;
+            line-height: 1.5;
+        }
+
+        footer {
+            padding: 18px;
+            text-align: center;
+            background: #111827;
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <nav class="navbar">
+            <h2 class="logo">DesignFlow</h2>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Build Better Websites</h1>
+                    <p>
+                        Learn how Flexbox and Grid work together to build clean,
+                        modern, and professional layouts.
+                    </p>
+                    <a href="#" class="button">Get Started</a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/hero-image.jpg" alt="Hero Image">
+                </div>
+            </section>
+
+            <section class="features">
+                <article class="card">
+                    <h3>Fast</h3>
+                    <p>Create layouts quickly using CSS properties.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Flexible</h3>
+                    <p>Build responsive layouts that easily adapt to different screen sizes.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Modern</h3>
+                    <p>Design clean and attractive websites using modern CSS techniques.</p>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <p>Lecture 14 - Flexbox and Grid Landing Page</p>
+        </footer>
+    </div>
+</body>
+
+</html>
