@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 18 - Functions and Arrays</title>
+</head>
+<body>
+    <h2>Change Background</h2>
+
+    <button type="button" onclick="changeBackground('blue')">Blue</button>
+    <button type="button" onclick="changeBackground('red')">Red</button>
+    <button type="button" onclick="changeBackground('teal')">Teal</button>
+    <button type="button" onclick="changeBackground('green')">Green</button>
+    <button type="button" onclick="changeBackground('white')">Back to Default</button>
+
+    <br><br>
+
+    <!-- Background change function -->
+    <script>
+        function changeBackground(color) {
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+
+    <!-- Lecture 18 JavaScript examples -->
+    <script src="js/main.js"></script>
+</body>
+</html>
